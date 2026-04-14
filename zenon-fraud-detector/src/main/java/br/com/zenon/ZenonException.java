@@ -1,7 +1,7 @@
 package br.com.zenon;
 
-public class Exceptions extends RuntimeException {
-    public Exceptions(String message) {
+public class ZenonException extends RuntimeException {
+    public ZenonException(String message) {
         super(message);
     }
 }
